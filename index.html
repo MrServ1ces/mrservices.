@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MrServices - Shop</title>
+  <link rel="stylesheet" href="website.css">
+</head>
+<body>
+  <!-- Snowflakes container -->
+  <div class="snowflakes"></div>
+  
+  <!-- Navigering -->
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html#products">Products</a></li>
+      <li><a href="index.html#about">About us</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div id="cart-icon">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header>
+    <h1>✨ Welcome to MrServices ✨</h1>
+    <p>The best place for gaming services and web design since 2023.</p>
+  </header>
+
+  <!-- Produkter -->
+  <section id="products">
+    <h2>Products</h2>
+
+    <div class="product">
+      <a href="product-cheats.html" class="product-link">
+        <h3>Fortnite Cheats</h3>
+        <p>Fortnite cheats inject undetected!</p>
+        <p class="price">200 kr</p>
+      </a>
+      <button class="add-to-cart" data-name="Fortnite cheats" data-price="200">Add to cart</button>
+    </div>
+
+    <div class="product">
+      <a href="product-coaching.html" class="product-link">
+        <h3>Coaching Session</h3>
+        <p>60 min personlig coaching online.</p>
+        <p class="price">200 kr</p>
+      </a>
+      <button class="add-to-cart" data-name="Coaching session" data-price="200">Add to cart</button>
+    </div>
+
+    <div class="product">
+      <a href="product-spoofer.html" class="product-link">
+        <h3>Spoofer</h3>
+        <p>Spoofer for many games such as Fortnite, Valorant & Rainbow Six.</p>
+        <p class="price">350 kr</p>
+      </a>
+      <button class="add-to-cart" data-name="Spoofer" data-price="350">Add to cart</button>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About us</h2>
+    <p>MrServices is owned by an 18-year-old who studies coding in Sweden. ✨</p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email us at <a href="mailto:Mrwishno@gmail.com">Mrwishno@gmail.com</a></p>
+  </section>
+
+  <!-- Checkout overlay -->
+  <section id="checkout-overlay" class="hidden">
+    <div class="checkout-content">
+      <h2>🛒 Your checkout</h2>
+      <div id="cart-items"></div>
+      <p id="cart-total">Total: 0 kr</p>
+      
+      <!-- Stripe Payment Form -->
+      <form id="payment-form">
+        <div id="card-element">
+          <!-- Stripe.js will create card elements here -->
+        </div>
+        <div id="card-errors" role="alert"></div>
+        <button type="submit" id="submit-payment">
+          <span id="button-text">Pay now</span>
+          <div id="spinner" class="hidden"></div>
+        </button>
+      </form>
+      
+      <button id="close-checkout">✖ Close</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2023 MrServices</p>
+  </footer>
+
+  <!-- Particles -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Load Stripe.js -->
+  <script src="https://js.stripe.com/v3/"></script>
+  
+  <!-- JS -->
+  <script src="Website.js"></script>
+</body>
+</html>
